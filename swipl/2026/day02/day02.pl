@@ -77,7 +77,7 @@ test(rearranged) :-
 2,011,579 inferences, 0.828 CPU in 0.868 seconds (95% CPU, 2429077 Lips)
 */
 
-/* after tabling
+/* after tabling (and restart prolog...)
 ?- time(solve(input,P,Q)).
-1,534,974 inferences, 0.719 CPU in 0.719 seconds (100% CPU, 2135616 Lips)
+% 400,690 inferences, 0.000 CPU in 0.023 seconds (0% CPU, Infinite Lips)
 */
