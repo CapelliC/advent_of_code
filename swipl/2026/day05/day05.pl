@@ -85,3 +85,10 @@ test(11) :- day05:compute([int(9),oct],11).
 test(89) :- day05:compute([int(9),mul(9),1->9],89).
 
 test(small) :- small(Bs),day05:part1(Bs,4268).
+
+
+
+
+
+
+
